@@ -41,12 +41,12 @@ Sources:
 
 - [Original skill requirements](https://github.com/DebitMyData-PoW/debitmydata-skill/blob/8913bc778167d78823dfbd042627d234e122206c/README.md)
 - [Live OpenAPI](https://staging-api.debitmydata.io/openapi.json)
-- [Demo helper](https://github.com/DebitMyData-PoW/agent-gateway/blob/a0ad5d92c8aacb024d0e4b2d107da5074a8e0042/scripts/demo_agent.py)
-- [Gateway cryptography](https://github.com/DebitMyData-PoW/agent-gateway/blob/a0ad5d92c8aacb024d0e4b2d107da5074a8e0042/src/dmd_gateway/identity/crypto.py)
-- [Credential construction](https://github.com/DebitMyData-PoW/agent-gateway/blob/a0ad5d92c8aacb024d0e4b2d107da5074a8e0042/src/dmd_gateway/identity/credentials.py)
-- [Controller proofs](https://github.com/DebitMyData-PoW/agent-gateway/blob/a0ad5d92c8aacb024d0e4b2d107da5074a8e0042/src/dmd_gateway/services/controller_proofs.py)
-- [Idempotency](https://github.com/DebitMyData-PoW/agent-gateway/blob/a0ad5d92c8aacb024d0e4b2d107da5074a8e0042/src/dmd_gateway/services/idempotency.py)
-- [Staging guide](https://github.com/DebitMyData-PoW/agent-gateway/blob/a0ad5d92c8aacb024d0e4b2d107da5074a8e0042/docs/staging.md)
+- In the gateway repository (private since November 2026), at the gateway reference above:
+  the demo helper (`scripts/demo_agent.py`), the gateway's cryptography
+  (`src/dmd_gateway/identity/crypto.py`), credential construction
+  (`src/dmd_gateway/identity/credentials.py`), controller proofs
+  (`src/dmd_gateway/services/controller_proofs.py`), idempotency
+  (`src/dmd_gateway/services/idempotency.py`) and the staging guide (`docs/staging.md`)
 - [W3C EdDSA cryptosuites](https://www.w3.org/TR/2025/REC-vc-di-eddsa-20250515/#eddsa-jcs-2022)
 - [RFC 8785 JCS](https://www.rfc-editor.org/rfc/rfc8785)
 
