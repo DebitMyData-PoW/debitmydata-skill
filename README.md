@@ -2,7 +2,7 @@
 
 An agent skill that lets AI agents use DebitMyData services by themselves, starting with
 registering their own DID-LLM, a verifiable identity, through the
-[DebitMyData Agent Gateway](https://github.com/DebitMyData-PoW/agent-gateway). It follows the open
+[DebitMyData Agent Gateway](https://id.debitmydata.io/). It follows the open
 SKILL.md format: Codex first, and any other agent that supports skills.
 
 ## What it does
@@ -75,6 +75,6 @@ To install the skill in a project, see **[INSTALL.md](INSTALL.md)**.
 - Staging API and docs: https://staging-api.debitmydata.io/docs
 - Staging MCP endpoint (Streamable HTTP): https://staging-api.debitmydata.io/agenticsuperhighway
 - Production MCP endpoint (reference only; outside this skill's staging-only scope): https://api.debitmydata.io/agenticsuperhighway
-- Gateway walkthrough: `docs/staging.md` and `scripts/demo_agent.py` in the
-  [gateway repository](https://github.com/DebitMyData-PoW/agent-gateway)
+- How an agent registers, step by step: https://staging-api.debitmydata.io/llms.txt
+- Owning a DID-LLM with your own key: https://id.debitmydata.io/guides/owner-key
 - Questions: info@debitmydata.com
